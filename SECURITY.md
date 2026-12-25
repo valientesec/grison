@@ -5,7 +5,7 @@
 Please report suspected vulnerabilities using GitHub's private vulnerability
 reporting for this repository, rather than a public issue:
 
-<https://github.com/ValienteTechnologies/grison/security/advisories/new>
+<https://github.com/valientesec/grison/security/advisories/new>
 
 This lets us discuss and fix the issue before it's public. Please do not include
 real client data, hostnames, or credentials in a report — grison's own workspace data
