@@ -254,5 +254,5 @@ supports format 2.
 
 ## [0.3.2]
 
-See the [`v0.3.2`](https://github.com/ValienteTechnologies/grison/releases/tag/v0.3.2)
+See the [`v0.3.2`](https://github.com/valientesec/grison/releases/tag/v0.3.2)
 tag for the last format-1 release.
